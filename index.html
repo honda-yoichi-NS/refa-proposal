@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ReFa製品 導入提案 | NextSTAY</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;600&family=Noto+Sans+JP:wght@300;400;500&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --cream: #faf8f4;
+    --warm-white: #f5f2ec;
+    --gold: #b8986a;
+    --dark: #2c2620;
+    --mid: #6b5e52;
+    --light: #a09080;
+    --accent: #8c7355;
+    --border: #e0d8cc;
+    --section-bg: #f0ebe3;
+  }
+
+  body {
+    background: var(--cream);
+    font-family: 'Noto Sans JP', sans-serif;
+    color: var(--dark);
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .page {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 48px 48px 60px;
+  }
+
+  .header {
+    border-bottom: 1.5px solid var(--gold);
+    padding-bottom: 20px;
+    margin-bottom: 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+
+  .header-left .company {
+    font-size: 11px;
+    color: var(--light);
+    letter-spacing: 0.08em;
+    margin-bottom: 4px;
+  }
+
+  .header-left h1 {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 22px;
+    font-weight: 400;
+    color: var(--dark);
+    letter-spacing: 0.06em;
+  }
+
+  .header-left h1 span { color: var(--gold); }
+
+  .header-right {
+    text-align: right;
+    font-size: 11px;
+    color: var(--light);
+    line-height: 1.8;
+  }
+
+  .lead {
+    background: var(--section-bg);
+    border-left: 3px solid var(--gold);
+    padding: 12px 16px;
+    margin-bottom: 28px;
+    font-size: 12px;
+    color: var(--mid);
+    line-height: 1.8;
+  }
+
+  .section-title {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--accent);
+    letter-spacing: 0.1em;
+    margin-bottom: 10px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .section-title::before {
+    content: '';
+    display: inline-block;
+    width: 3px;
+    height: 13px;
+    background: var(--gold);
+    border-radius: 1px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 26px;
+    font-size: 12px;
+  }
+
+  thead tr { background: var(--dark); color: #fff; }
+
+  thead th {
+    padding: 8px 10px;
+    text-align: left;
+    font-weight: 500;
+    font-size: 11px;
+    letter-spacing: 0.05em;
+  }
+
+  thead th.right { text-align: right; }
+
+  tbody tr { border-bottom: 1px solid var(--border); }
+  tbody tr:nth-child(even) { background: var(--warm-white); }
+
+  tbody td {
+    padding: 9px 10px;
+    color: var(--dark);
+    vertical-align: middle;
+  }
+
+  tbody td.right {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    font-weight: 500;
+  }
+
+  tbody td.note {
+    font-size: 10.5px;
+    color: var(--light);
+  }
+
+  /* 商品名リンク */
+  .product-link {
+    color: var(--dark);
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    line-height: 1.4;
+  }
+
+  .product-link:hover {
+    color: var(--gold);
+    text-decoration: underline;
+  }
+
+  .product-link::after {
+    content: '↗';
+    font-size: 9px;
+    color: var(--gold);
+    flex-shrink: 0;
+    opacity: 0.8;
+  }
+
+  .sub-note {
+    font-size: 10.5px;
+    color: var(--light);
+    display: block;
+    margin-top: 1px;
+  }
+
+  .footnote {
+    font-size: 11px;
+    color: var(--light);
+    margin-top: -18px;
+    margin-bottom: 26px;
+    line-height: 1.9;
+  }
+
+  .footer {
+    border-top: 1px solid var(--border);
+    margin-top: 20px;
+    padding-top: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    font-size: 11px;
+    color: var(--light);
+  }
+
+  .footer .notes { text-align: right; line-height: 1.8; }
+
+  @media print {
+    body { background: #fff; }
+    .page { padding: 28px 32px; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="header">
+    <div class="header-left">
+      <div class="company">株式会社NextSTAY　宿泊施設アメニティ提案</div>
+      <h1>ReFa 製品　<span>導入価格のご提案</span></h1>
+    </div>
+    <div class="header-right">
+      発行日：2026年3月<br>
+      作成：株式会社NextSTAY
+    </div>
+  </div>
+
+  <div class="lead">
+    ReFaブランド（MTG社）製品の導入お見積価格一覧です。商品名のリンクより公式サイトでの詳細をご確認いただけます。<br>
+    全価格は税抜表示です。導入数量や組み合わせによりご相談可能ですので、お気軽にお問い合わせください。
+  </div>
+
+  <!-- ① シャワーヘッド -->
+  <div class="section-title">① シャワーヘッド・水回り機器</div>
+  <table>
+    <thead>
+      <tr>
+        <th style="width:62%">商品名</th>
+        <th class="right" style="width:22%">お見積価格（税抜）</th>
+        <th style="width:16%">備考</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>
+          <a class="product-link" href="https://www.refa.net/item/refa_fine_bubble_dia_90/" target="_blank">ReFa FINE BUBBLE DIA 90（銀）</a>
+          <span class="sub-note">止水機能付 ※2025.06.04発売</span>
+        </td>
+        <td class="right">24,500円</td>
+        <td class="note"></td>
+      </tr>
+      <tr>
+        <td><a class="product-link" href="https://www.refa.net/item/refa_fine_bubble_u/" target="_blank">ReFa FINE BUBBLE U（白／銀）</a></td>
+        <td class="right">21,000円</td>
+        <td class="note"></td>
+      </tr>
+      <tr>
+        <td><a class="product-link" href="https://www.refa.net/item/refa_fine_bubble_u/" target="_blank">ReFa FINE BUBBLE U（黒）</a></td>
+        <td class="right">23,100円</td>
+        <td class="note"></td>
+      </tr>
+      <tr>
+        <td><a class="product-link" href="https://www.refa.net/item/refa_fine_bubble_pure/" target="_blank">ReFa FINE BUBBLE PURE（白）</a></td>
+        <td class="right">21,000円</td>
+        <td class="note"></td>
+      </tr>
+      <tr>
+        <td><a class="product-link" href="https://www.refa.net/item/refa_fine_bubble_pure/" target="_blank">ReFa FINE BUBBLE PURE（黒）</a></td>
+        <td class="right">23,100円</td>
+        <td class="note"></td>
+      </tr>
+      <tr>
+        <td><a class="product-link" href="https://www.refa.net/item/refa_fine_bubble_dia/" target="_blank">ReFa FINE BUBBLE DIA 120（白）</a></td>
+        <td class="right">33,600円</td>
+        <td class="note"></td>
+      </tr>
+      <tr>
+        <td><a class="product-link" href="https://www.refa.net/item/refa_fine_bubble_dia/" target="_blank">ReFa FINE BUBBLE DIA 120（黒）</a></td>
+        <td class="right">37,100円</td>
+        <td class="note"></td>
+      </tr>
+      <tr>
+        <td><a class="product-link" href="https://www.refa.net/item/refa_fine_bubble_dia/" target="_blank">ReFa FINE BUBBLE DIA 150（白）</a></td>
+        <td class="right">47,600円</td>
+        <td class="note"></td>
+      </tr>
+      <tr>
+        <td><a class="product-link" href="https://www.refa.net/item/refa_fine_bubble_dia/" target="_blank">ReFa FINE BUBBLE DIA 150（黒）</a></td>
+        <td class="right">52,500円</td>
+        <td class="note"></td>
+      </tr>
+      <tr>
+        <td>
+          <a class="product-link" href="https://www.refa.net/item/refa_fine_bubble_pure/" target="_blank">ReFa PURE CARTRIDGE</a>
+          <span class="sub-note">塩素除去用カートリッジ</span>
+        </td>
+        <td class="right">1,750円</td>
+        <td class="note">消耗品</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- ② 大型水設備 -->
+  <div class="section-title">② 大型水設備（元付け・浴槽・洗濯用）</div>
+  <table>
+    <thead>
+      <tr>
+        <th style="width:62%">商品名</th>
+        <th class="right" style="width:22%">お見積価格（税抜）</th>
+        <th style="width:16%">備考</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>
+          <a class="product-link" href="https://www.refa.net/item/refa_ultra_fine_bubble_suigen/" target="_blank">ReFa ULTRA FINE BUBBLE SUIGEN</a>
+          <span class="sub-note">水道口径13mm／20mm</span>
+        </td>
+        <td class="right">223,080円</td>
+        <td class="note"></td>
+      </tr>
+      <tr>
+        <td>
+          <a class="product-link" href="https://www.refa.net/item/refa_ultra_fine_bubble_suigen/" target="_blank">ReFa ULTRA FINE BUBBLE SUIGEN</a>
+          <span class="sub-note">水道口径25mm（二世帯〜6戸以下集合住宅向け）</span>
+        </td>
+        <td class="right">382,800円</td>
+        <td class="note"></td>
+      </tr>
+      <tr>
+        <td><a class="product-link" href="https://www.refa.net/item/refa_ultra_fine_bubble_bath/" target="_blank">ReFa ULTRA FINE BUBBLE BATH</a></td>
+        <td class="right">54,600円</td>
+        <td class="note">浴槽用</td>
+      </tr>
+      <tr>
+        <td><a class="product-link" href="https://www.refa.net/item/refa_ultra_fine_bubble_laundry/" target="_blank">ReFa ULTRA FINE BUBBLE LAUNDRY</a></td>
+        <td class="right">8,260円</td>
+        <td class="note">洗濯機用</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- ③ ヘアケア・美容機器 -->
+  <div class="section-title">③ ヘアケア・美容機器</div>
+  <table>
+    <thead>
+      <tr>
+        <th style="width:62%">商品名</th>
+        <th class="right" style="width:22%">お見積価格（税抜）</th>
+        <th style="width:16%">備考</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="product-link" href="https://www.refa.net/item/refa_beautech_head_spa/" target="_blank">ReFa BEAUTECH HEAD SPA（黒／白）</a></td>
+        <td class="right">23,100円</td>
+        <td class="note"></td>
+      </tr>
+      <tr>
+        <td><a class="product-link" href="https://www.refa.net/item/refa_carat_ray/" target="_blank">ReFa CARAT RAY</a></td>
+        <td class="right">20,636円</td>
+        <td class="note"></td>
+      </tr>
+      <tr>
+        <td><a class="product-link" href="https://www.refa.net/item/refa_ion_care_brush/" target="_blank">ReFa ION CARE BRUSH</a></td>
+        <td class="right">4,235円</td>
+        <td class="note"></td>
+      </tr>
+      <tr>
+        <td><a class="product-link" href="https://www.refa.net/item/refa_epi/" target="_blank">ReFa EPI</a></td>
+        <td class="right">26,600円</td>
+        <td class="note"></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- ④ シャンプー・消耗品 -->
+  <div class="section-title">④ シャンプー・トリートメント（消耗品）</div>
+  <table>
+    <thead>
+      <tr>
+        <th style="width:62%">商品名</th>
+        <th class="right" style="width:22%">お見積価格（税抜）</th>
+        <th style="width:16%">備考</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="product-link" href="https://www.refa.net/item/refa_milk_protein_hair_care_line/" target="_blank">ReFa MILK PROTEIN SHAMPOO 500mL</a></td>
+        <td class="right">13,860円</td>
+        <td class="note">10本単位</td>
+      </tr>
+      <tr>
+        <td><a class="product-link" href="https://www.refa.net/item/refa_milk_protein_hair_care_line/" target="_blank">ReFa MILK PROTEIN TREATMENT 500g</a></td>
+        <td class="right">13,860円</td>
+        <td class="note">10本単位</td>
+      </tr>
+      <tr>
+        <td><a class="product-link" href="https://www.refa.net/item/refa_milk_protein_hair_care_line/" target="_blank">ReFa MILK PROTEIN OUTBATH TREATMENT 100g</a></td>
+        <td class="right">13,860円</td>
+        <td class="note">10本単位</td>
+      </tr>
+      <tr>
+        <td><a class="product-link" href="https://www.refa.net/item/refa_ion_care_shampoo/" target="_blank">ReFa ION CARE SHAMPOO 300mL</a></td>
+        <td class="right">16,940円</td>
+        <td class="note">10本単位</td>
+      </tr>
+      <tr>
+        <td><a class="product-link" href="https://www.refa.net/item/refa_ion_care_treatment/" target="_blank">ReFa ION CARE TREATMENT 290g</a></td>
+        <td class="right">18,480円</td>
+        <td class="note">10本単位</td>
+      </tr>
+      <tr>
+        <td>
+          <a class="product-link" href="https://www.refa.net/item/refa_beautech_hair_care_line/" target="_blank">ReFa ビューテックシリーズ ミニボトルセットポーチ 50mL</a>
+        </td>
+        <td class="right">58,806円</td>
+        <td class="note">30個単位</td>
+      </tr>
+      <tr>
+        <td>
+          <a class="product-link" href="https://www.refa.net/item/refa_beautech_hair_care_line/" target="_blank">ReFa ビューテックシリーズ 3連パウチ 10mL 化粧箱仕様</a>
+        </td>
+        <td class="right">31,493円</td>
+        <td class="note">100個単位</td>
+      </tr>
+      <tr>
+        <td><a class="product-link" href="https://www.refa.net/item/refa_spa_tablet/" target="_blank">ReFa SPA TABLET 3錠（500円/1包）</a></td>
+        <td class="right">46,200円</td>
+        <td class="note">120包単位</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="footnote">
+    ※ 全価格は税抜表示です。別途消費税が発生します。<br>
+    ※ 送料・取付工事費が別途発生する場合があります。詳細はご相談ください。<br>
+    ※ 価格・仕様は予告なく変更となる場合があります。
+  </div>
+
+  <div class="footer">
+    <div>
+      株式会社NextSTAY　別府エリア宿泊施設運営サポート担当
+    </div>
+    <div class="notes">
+      お問い合わせ・ご発注はNextSTAYまで<br>
+      本資料の価格は参考値です。正式見積はお問い合わせください。
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
